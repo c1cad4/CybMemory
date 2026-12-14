@@ -1,18 +1,17 @@
+[**◈ C1CAD4**](https://github.com/c1cad4)　/　`MEMORY`　/　`PYTHON`
+
 # CybMemory
 
-Хранение и поиск знаний
+**Find a fact and trace it to its source.**
 
-## Реализовано
+Every knowledge record needs a source. SQLite FTS5 handles text search. `execute_once` keeps concurrent retries from writing the same task twice and rolls back failed tasks.
 
-SQLite WAL, полнотекстовый FTS5-поиск и обязательный источник для каждого знания. Знания и результаты задач долговременны. Атомарный execute_once предотвращает повторные записи при конкурентных retry; сбой откатывает записи всей задачи.
+**Test locally** · Python 3.12+
 
-## Проверка
-
-```bash
+```sh
 python3 -m unittest discover -s tests -v
 ```
 
+---
 
-## Интеграция
-
-[Сквозной API и UI](https://github.com/c1cad4/CybCore) · [Карта экосистемы](https://github.com/c1cad4/cybOS)
+[Source](cybmemory/) · [Tests](tests/) · [CybCore API](https://github.com/c1cad4/CybCore) · [License](LICENSE)
